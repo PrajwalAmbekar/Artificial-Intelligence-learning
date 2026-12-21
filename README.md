@@ -1,9 +1,12 @@
 # Artificial Intelligence Learning
-![Node.js](https://shields.io)
-![LangChain](https://shields.io)
-![Google Gemini](https://shields.io)
-![MCP](https://shields.io)
-![Redis](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="Node.js" />
+  <img src="https://shields.io" alt="LangChain" />
+  <img src="https://shields.io" alt="Google Gemini" />
+  <img src="https://shields.io" alt="MCP" />
+  <img src="https://shields.io" alt="Redis" />
+</p>
+
 
 
 ```mermaid
