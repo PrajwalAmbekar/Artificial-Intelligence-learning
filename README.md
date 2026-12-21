@@ -1,8 +1,10 @@
 # Artificial Intelligence Learning
 ![Node.js](https://shields.io)
 ![LangChain](https://shields.io)
-![Gemini](https://shields.io)
+![Google Gemini](https://shields.io)
 ![MCP](https://shields.io)
+![Redis](https://shields.io)
+
 
 ```mermaid
 graph LR
