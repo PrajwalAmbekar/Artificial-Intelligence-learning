@@ -1,4 +1,17 @@
 # Artificial Intelligence Learning
+![Node.js](https://shields.io)
+![LangChain](https://shields.io)
+![Gemini](https://shields.io)
+![MCP](https://shields.io)
+
+```mermaid
+graph LR
+    Client[Express API] --> LLM[LLM Integration]
+    Client --> Agent[LangGraph Agent + Tavily]
+    Client --> HITL[Memory & Human-in-the-Loop]
+    Client --> MCP[MCP Client] <-->|stdio| MCPServer[MCP Server]
+    Client --> RAG[RAG Pipeline] <--> Redis[(Redis Vector Store)]
+```
 
 A practical JavaScript workspace for learning modern AI application patterns with Google Gemini, LangChain, LangGraph, MCP, Redis, and RAG.
 
