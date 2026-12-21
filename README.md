@@ -1,10 +1,10 @@
 # Artificial Intelligence Learning
 <p>
-  <img src="https://shields.io" alt="Node.js" />
-  <img src="https://shields.io" alt="LangChain" />
-  <img src="https://shields.io" alt="Google Gemini" />
-  <img src="https://shields.io" alt="MCP" />
-  <img src="https://shields.io" alt="Redis" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&amp;logo=node.js&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/MCP-555555?style=for-the-badge" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
 </p>
 
 
